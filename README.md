@@ -205,4 +205,4 @@ config/site.yaml
 
 ## 许可
 
-[MIT](./LICENSE)
+[MITNC-1.0](./LICENSE)
