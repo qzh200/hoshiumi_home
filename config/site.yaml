@@ -185,8 +185,8 @@ social:
     url: https://blog.hoshiumi.xyz/rss.xml
     icon: lucide:rss
   - enabled: true
-    label: 问题反馈
-    url: https://github.com/qzh200/issues
+    label: 联系邮箱
+    url: mailto:admin@hoshiumi.xyz
     icon: lucide:mail
   - enabled: true
     label: GitHub
