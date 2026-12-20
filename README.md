@@ -67,7 +67,7 @@ links:
 ### 临时关掉一个卡片
 
 ```yaml
-- id: sink
+- id: status
   enabled: false
 ```
 
